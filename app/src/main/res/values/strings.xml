@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Speech Synthesis</string>
+    <string name="greeting">Hey there</string>
+    <string name="app_subtitle">Your words, in a native English voice — fully offline.</string>
+    <string name="section_your_speech">Speak</string>
+    <string name="section_recognized">Your words</string>
+    <string name="section_voice_type">Who should say it?</string>
+    <string name="section_output">Hear it back</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_loading">Warming up</string>
+    <string name="status_recording">Listening</string>
+    <string name="status_recognized">Caught it</string>
+    <string name="status_listening">Listening…</string>
+    <string name="tap_to_speak">Hold the moment — tap to speak</string>
+    <string name="tap_to_stop">I\'m listening — tap to finish</string>
+    <string name="preparing_offline">Getting your offline studio ready…</string>
+    <string name="hint_ready">Speak naturally in English. I\'ll turn it into editable text.</string>
+    <string name="hint_listening">Take your time. Tap again when you\'re done.</string>
+    <string name="hint_edit">Tweak anything before you play it back.</string>
+    <string name="transcript_hint">Your words will land here…</string>
+    <string name="clear">Clear</string>
+    <string name="play_native_voice">Play it back</string>
+    <string name="stop_playback">Stop</string>
+    <string name="output_placeholder">Pick a voice personality, then play your words back.</string>
+    <string name="voice_child">Child</string>
+    <string name="voice_teen">Teen</string>
+    <string name="voice_male">Male</string>
+    <string name="voice_female">Female</string>
+    <string name="voice_elderly">Elderly</string>
+    <string name="permission_required">Microphone access is needed so I can hear you.</string>
+    <string name="speech_unavailable">Offline listening isn\'t ready yet.</string>
+    <string name="speech_model_error">Couldn\'t load the offline speech model.</string>
+    <string name="tts_unavailable">Your native voice engine isn\'t ready yet.</string>
+    <string name="tts_init_error">Couldn\'t load the bundled native voices.</string>
+    <string name="empty_text">Add or speak some words before playing.</string>
+    <string name="recognition_error">I couldn\'t catch that. Tap the mic and try again.</string>
+    <string name="no_match">No speech heard. Tap the mic and try again.</string>
+</resources>

@@ -1,0 +1,24 @@
+Speech Synthesis includes third-party components:
+
+1) Vosk / vosk-android
+   https://alphacephei.com/vosk/
+   License: Apache License 2.0
+
+2) sherpa-onnx
+   https://github.com/k2-fsa/sherpa-onnx
+   License: Apache License 2.0
+
+3) Piper English voices (Amy / Norman) and related assets
+   https://github.com/rhasspy/piper
+   Voice models are typically distributed under MIT; check upstream voice cards.
+
+4) eSpeak NG data (bundled for Piper phonemization)
+   https://github.com/espeak-ng/espeak-ng
+   License: GPL-3.0-or-later (data/files as distributed upstream)
+
+5) AndroidX / Material Components
+   https://developer.android.com/jetpack
+   License: Apache License 2.0
+
+Bundled model and library binaries under app/src/main/assets and app/libs
+remain subject to their upstream licenses.
